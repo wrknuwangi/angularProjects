@@ -1,0 +1,9 @@
+<div class="cart-box">
+    <h2>2. Computed Signals</h2>
+    <p>Price: $100 | Quantity: {{ qty() }}</p>
+    <button (click)="add()">Add Item</button>
+    <hr/>
+    <p>Subtotal: {{ subtotal() | currency }}</p>
+    <p>Tax (10%): {{ tax() | currency }}</p>
+    <h3>Grand Total: {{ total() | currency }}</h3>
+</div>
